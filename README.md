@@ -24,3 +24,4 @@ Topologi Ring digunakan untuk membentuk jaringan yang terstruktur dengan aliran 
 ## Kekurangan
 - Jika satu jalur terputus, jaringan dapat terganggu
 - Troubleshooting lebih sulit dibanding topologi star
+![Topologi](https://github.com/lutfifahriz/cisco-topology-Ring/blob/main/TOPOLOGI%20RING.png)
